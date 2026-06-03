@@ -1,0 +1,9 @@
+[project]
+name = "spritesheet-forge"
+version = "0.1.0"
+description = "Small Python CLI toolkit for processing paired game icon sheets."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "Pillow>=10",
+]

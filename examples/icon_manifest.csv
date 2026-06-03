@@ -1,0 +1,17 @@
+index,name,source_sheet,source_col,source_row,x0,y0,x1,y1,output
+1,example_icon_1,transparent_sheet.png,1,1,0,0,317,314,examples/icons/example_icon_1.png
+2,example_icon_2,transparent_sheet.png,2,1,317,0,627,314,examples/icons/example_icon_2.png
+3,example_icon_3,transparent_sheet.png,3,1,627,0,936,314,examples/icons/example_icon_3.png
+4,example_icon_4,transparent_sheet.png,4,1,936,0,1254,314,examples/icons/example_icon_4.png
+5,example_icon_5,transparent_sheet.png,1,2,0,314,317,618,examples/icons/example_icon_5.png
+6,example_icon_6,transparent_sheet.png,2,2,317,314,627,618,examples/icons/example_icon_6.png
+7,example_icon_7,transparent_sheet.png,3,2,627,314,936,618,examples/icons/example_icon_7.png
+8,example_icon_8,transparent_sheet.png,4,2,936,314,1254,618,examples/icons/example_icon_8.png
+9,example_icon_9,transparent_sheet.png,1,3,0,618,317,919,examples/icons/example_icon_9.png
+10,example_icon_10,transparent_sheet.png,2,3,317,618,627,919,examples/icons/example_icon_10.png
+11,example_icon_11,transparent_sheet.png,3,3,627,618,936,919,examples/icons/example_icon_11.png
+12,example_icon_12,transparent_sheet.png,4,3,936,618,1254,919,examples/icons/example_icon_12.png
+13,example_icon_13,transparent_sheet.png,1,4,0,919,317,1254,examples/icons/example_icon_13.png
+14,example_icon_14,transparent_sheet.png,2,4,317,919,627,1254,examples/icons/example_icon_14.png
+15,example_icon_15,transparent_sheet.png,3,4,627,919,936,1254,examples/icons/example_icon_15.png
+16,example_icon_16,transparent_sheet.png,4,4,936,919,1254,1254,examples/icons/example_icon_16.png
